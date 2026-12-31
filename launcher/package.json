@@ -4,7 +4,7 @@
   "version": "1.0.1",
   "description": "Launcher für KREAKS",
   "main": "src/main.js",
-  "author": "Jonas Tim Hoppe",
+  "author": "KREAK",
   "license": "UNLICENSED",
   "scripts": {
     "start": "electron .",
